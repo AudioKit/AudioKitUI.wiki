@@ -93,6 +93,19 @@ required public init?(coder aDecoder: NSCoder)
 ### `table`
 
 <dl>
+<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
+<dd>
+
+``` swift
+public var table: Table
+```
+
+</dd>
+</dl>
+
+### `table`
+
+<dl>
 <dt><code>!((!os(macOS) || targetEnvironment(macCatalyst)))</code></dt>
 <dd>
 
