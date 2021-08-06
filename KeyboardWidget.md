@@ -18,25 +18,13 @@ public typealias UIViewType = KeyboardView
 
 ## Initializers
 
-### `init(delegate:firstOctave:octaveCount:)`
+### `init(delegate:firstOctave:octaveCount:polyphonicMode:)`
 
 ``` swift
-public init(delegate: KeyboardDelegate? = nil, firstOctave: Int = 2, octaveCount: Int = 2) 
+public init(delegate: KeyboardDelegate? = nil, firstOctave: Int, octaveCount: Int, polyphonicMode: Bool) 
 ```
 
 ## Properties
-
-### `firstOctave`
-
-``` swift
-public var firstOctave = 2
-```
-
-### `octaveCount`
-
-``` swift
-public var octaveCount = 2
-```
 
 ### `delegate`
 
