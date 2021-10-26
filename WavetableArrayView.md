@@ -15,7 +15,7 @@ public struct WavetableArrayView: View
 ``` swift
 public init(_ node: DynamicWaveformNode,
                 selectedValue: Binding<AUValue>,
-                realWavetables: [Table],
+                realWavetables: [AudioKit.Table],
                 backgroundColor: Color = Color.black,
                 arrayStrokeColor: Color = Color.white.opacity(0.4),
                 selectedStrokeColor: Color = Color.white.opacity(1.0),

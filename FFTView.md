@@ -10,7 +10,7 @@ public struct FFTView: View
 
 ## Initializers
 
-### `init(_:linearGradient:paddingFraction:includeCaps:validBinCount:barCount:maxAmplitude:minAmplitude:)`
+### `init(_:linearGradient:paddingFraction:includeCaps:numberOfBars:maxAmplitude:minAmplitude:)`
 
 ``` swift
 public init(_ node: Node,
@@ -19,10 +19,9 @@ public init(_ node: Node,
                                                                 endPoint: .center),
                 paddingFraction: CGFloat = 0.2,
                 includeCaps: Bool = true,
-                validBinCount: FFTValidBinCount? = nil,
-                barCount: Int? = nil,
-                maxAmplitude: Float = -10.0,
-                minAmplitude: Float = -150.0)
+                numberOfBars: Int = 50,
+                maxAmplitude: Double = -10.0,
+                minAmplitude: Double = -150.0)
 ```
 
 ## Properties

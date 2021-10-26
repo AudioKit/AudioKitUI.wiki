@@ -28,7 +28,7 @@ public class ADSRView: NSView
 Type of function to call when values of the ADSR have changed
 
 ``` swift
-public typealias ADSRCallback = (Float, Float, Float, Float) -> Void
+public typealias ADSRCallback = (AUValue, AUValue, AUValue, AUValue) -> Void
 ```
 
 </dd>
@@ -108,37 +108,37 @@ public required init?(coder aDecoder: NSCoder)
 
 ## Properties
 
-### `attack`
+### `attackDuration`
 
 <dl>
 <dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
 <dd>
 
-Attack amount, Default:​ 0.5
+Attack duration in seconds, Default:​ 0.1
 
 ``` swift
-open var attack: Float = 0.5 
+open var attackDuration: AUValue = 0.100
 ```
 
 </dd>
 </dl>
 
-### `decay`
+### `decayDuration`
 
 <dl>
 <dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
 <dd>
 
-Decay amount, Default:​ 0.5
+Decay duration in seconds, Default:​ 0.1
 
 ``` swift
-open var decay: Float = 0.5 
+open var decayDuration: AUValue = 0.100
 ```
 
 </dd>
 </dl>
 
-### `sustain`
+### `sustainLevel`
 
 <dl>
 <dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
@@ -147,127 +147,22 @@ open var decay: Float = 0.5
 Sustain Level (0-1), Default:​ 0.5
 
 ``` swift
-open var sustain: Float = 0.5 
+open var sustainLevel: AUValue = 1.0
 ```
 
 </dd>
 </dl>
 
-### `release`
+### `releaseDuration`
 
 <dl>
 <dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
 <dd>
 
-Release amount, Default:​ 0.5
+Release duration in seconds, Default:​ 0.1
 
 ``` swift
-open var release: Float = 0.5 
-```
-
-</dd>
-</dl>
-
-### `dragSlew`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-How much to slow the  drag - lower is slower, Default:​ 0.005
-
-``` swift
-open var dragSlew: Float = 0.005
-```
-
-</dd>
-</dl>
-
-### `attackCurve`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-How much curve to apply to the attack section - 0 = no curve, 1 = full curve, Default:​ 1.0
-
-``` swift
-open var attackCurve: Float = 1.0 
-```
-
-</dd>
-</dl>
-
-### `decayCurve`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-How much curve to apply to the decay section - 0 = no curve, 1 = full curve, Default:​ 1.0
-
-``` swift
-open var decayCurve: Float = 1.0 
-```
-
-</dd>
-</dl>
-
-### `releaseCurve`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-How much curve to apply to the release section - 0 = no curve, 1 = full curve, Default:​ 1.0
-
-``` swift
-open var releaseCurve: Float = 1.0 
-```
-
-</dd>
-</dl>
-
-### `useGradient`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-Use gradient or solid color sections, Default:​ false
-
-``` swift
-open var useGradient: Bool = false 
-```
-
-</dd>
-</dl>
-
-### `attackPaddingPercent`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-How much area to leave before attack to allow manipulation if attack == 0
-
-``` swift
-open var attackPaddingPercent: CGFloat = 0.06
-```
-
-</dd>
-</dl>
-
-### `releasePaddingPercent`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-How much area to leave after release
-
-``` swift
-open var releasePaddingPercent: CGFloat = 0.01
+open var releaseDuration: AUValue = 0.100
 ```
 
 </dd>
@@ -358,7 +253,7 @@ Color in the release portion of the UI element
 Background color
 
 ``` swift
-@IBInspectable open var bgColor: UIColor = .clear
+@IBInspectable open var bgColor: UIColor = #colorLiteral(red: 0, green: 0, blue: 0, alpha: 1)
 ```
 
 </dd>
@@ -373,7 +268,7 @@ Background color
 Width of the envelope curve
 
 ``` swift
-@IBInspectable open var curveStrokeWidth: CGFloat = 2
+@IBInspectable open var curveStrokeWidth: CGFloat = 1
 ```
 
 </dd>
@@ -515,32 +410,6 @@ public var callback: ADSRCallback
 </dl>
 
 ## Methods
-
-### `setAllCurves(curve:)`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-``` swift
-public func setAllCurves(curve: Float) 
-```
-
-</dd>
-</dl>
-
-### `setAllColors(color:)`
-
-<dl>
-<dt><code>!os(macOS) || targetEnvironment(macCatalyst)</code></dt>
-<dd>
-
-``` swift
-public func setAllColors(color: UIColor) 
-```
-
-</dd>
-</dl>
 
 ### `prepareForInterfaceBuilder()`
 
