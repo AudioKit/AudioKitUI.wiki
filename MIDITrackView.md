@@ -1,177 +1,47 @@
 # MIDITrackView
 
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Display a MIDI Sequence in a track
+MIDI track UI similar to the one in your DAW
 
 ``` swift
-public class MIDITrackView: UIView 
+public struct MIDITrackView: View 
 ```
-
-</dd>
-</dl>
 
 ## Inheritance
 
-`UIView`
+`View`
 
 ## Initializers
 
-### `init(frame:midiFile:trackNumber:sampler:sequencer:)`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Initialize the Track View
+### `init(trackWidth:trackHeight:fileURL:noteZoom:)`
 
 ``` swift
-public convenience init(frame: CGRect, midiFile: URL!,
-                            trackNumber: Int,
-                            sampler: MIDISampler,
-                            sequencer: AppleSequencer) 
+public init(trackWidth: CGFloat, trackHeight: CGFloat, fileURL: URL, noteZoom: CGFloat = 50_000) 
 ```
-
-</dd>
-</dl>
-
-### `init(frame:)`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Default init from superclass
-
-``` swift
-public override init(frame: CGRect) 
-```
-
-</dd>
-</dl>
-
-### `init?(coder:)`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Initialization within Interface Builder
-
-``` swift
-public required init?(coder: NSCoder) 
-```
-
-</dd>
-</dl>
 
 ## Properties
 
-### `midiTrackNoteMap`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-MIDI Track Note Map
+### `isPlaying`
 
 ``` swift
-public var midiTrackNoteMap: MIDIFileTrackNoteMap!
+@State public var isPlaying = false
 ```
 
-</dd>
-</dl>
-
-### `sampler`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Sampler
+### `fileURL`
 
 ``` swift
-public var sampler: MIDISampler!
+public var fileURL: URL
 ```
 
-</dd>
-</dl>
+### `noteZoom`
 
-### `sequencer`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Sequencer
+Sets the zoom level of the track
 
 ``` swift
-public var sequencer: AppleSequencer!
+public var noteZoom: CGFloat = 50_000
 ```
 
-</dd>
-</dl>
-
-### `noteZoomConstant`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-How far the view is zoomed in
+### `body`
 
 ``` swift
-public var noteZoomConstant: Double = 10_000.0
+public var body: some View 
 ```
-
-</dd>
-</dl>
-
-## Methods
-
-### `play()`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Cursor which displays for the first few seconds of the midi clip until it goes out of bounds
-
-``` swift
-public func play() 
-```
-
-</dd>
-</dl>
-
-### `stop()`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Stop
-
-``` swift
-public func stop() 
-```
-
-</dd>
-</dl>
-
-### `populateViewNotes()`
-
-<dl>
-<dt><code>targetEnvironment(macCatalyst) || os(iOS)</code></dt>
-<dd>
-
-Populate view notes
-
-``` swift
-public func populateViewNotes() 
-```
-
-</dd>
-</dl>

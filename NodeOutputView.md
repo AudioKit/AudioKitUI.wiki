@@ -10,10 +10,10 @@ public struct NodeOutputView: ViewRepresentable
 
 ## Initializers
 
-### `init(_:color:bufferSize:)`
+### `init(_:color:backgroundColor:bufferSize:)`
 
 ``` swift
-public init(_ node: Node, color: Color = .gray, bufferSize: Int = 1024) 
+public init(_ node: Node, color: Color = .gray, backgroundColor: Color = .clear, bufferSize: Int = 1024) 
 ```
 
 ## Methods

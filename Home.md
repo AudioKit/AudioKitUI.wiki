@@ -2,14 +2,13 @@
 
   - [ADSRView](./ADSRView):
     A click and draggable view of an ADSR Envelope (Atttack, Decay, Sustain, Release)
+    All values are normalised 0-\>1, so scale them how you would like in your callback
   - [ADSRView](./ADSRView):
     A click and draggable view of an ADSR Envelope (Atttack, Decay, Sustain, Release)
   - [KeyboardView](./KeyboardView):
     Clickable keyboard mainly used for AudioKit playgrounds
   - [KeyboardView](./KeyboardView):
     View that displays a piano keyboard
-  - [MIDITrackView](./MIDITrackView):
-    Display a MIDI Sequence in a track
   - [MultitouchGestureRecognizer](./MultitouchGestureRecognizer):
     `UIGestureRecognizer` subclass which tracks the state of individual touches.
   - [FloatPlot](./FloatPlot)
@@ -31,11 +30,14 @@
   - [MetalFragment](./MetalFragment)
   - [KeyboardWidget](./KeyboardWidget)
   - [Knob](./Knob)
+  - [MIDITrackView](./MIDITrackView):
+    MIDI track UI similar to the one in your DAW
   - [FFTView](./FFTView)
   - [FloatPlotView](./FloatPlotView)
   - [NodeFFTView](./NodeFFTView)
   - [NodeOutputView](./NodeOutputView)
   - [NodeRollingView](./NodeRollingView)
+  - [RawOutputView](./RawOutputView)
   - [WavetableArrayView](./WavetableArrayView)
   - [WavetableView](./WavetableView)
 

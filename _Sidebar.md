@@ -17,6 +17,7 @@
   - [NodeFFTView](./NodeFFTView)
   - [NodeOutputView](./NodeOutputView)
   - [NodeRollingView](./NodeRollingView)
+  - [RawOutputView](./RawOutputView)
   - [RollingViewData](./RollingViewData)
   - [TableView](./TableView)
   - [Waveform](./Waveform)
