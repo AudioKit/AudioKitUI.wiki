@@ -28,10 +28,16 @@
   - [MultitouchGestureRecognizer.MultitouchState](./MultitouchGestureRecognizer_MultitouchState):
     The current gesture recognizer state, as it pertains to the `sustain` setting.
   - [MetalFragment](./MetalFragment)
+  - [ArcKnob](./ArcKnob)
   - [KeyboardWidget](./KeyboardWidget)
   - [Knob](./Knob)
   - [MIDITrackView](./MIDITrackView):
     MIDI track UI similar to the one in your DAW
+  - [MusicalDurationStepper](./MusicalDurationStepper)
+  - [ReverbPresetStepper](./ReverbPresetStepper)
+  - [TapCountingDrumPadGrid](./TapCountingDrumPadGrid)
+  - [TempoDraggableStepper](./TempoDraggableStepper)
+  - [MultitouchOverlayView](./MultitouchOverlayView)
   - [FFTView](./FFTView)
   - [FloatPlotView](./FloatPlotView)
   - [NodeFFTView](./NodeFFTView)
@@ -56,6 +62,7 @@
   - [ViewRepresentable](./ViewRepresentable)
   - [ADSRCallback](./ADSRCallback):
     Call back for values for attack, decay, sustain, and release parameters
+  - [TouchCallback](./TouchCallback)
   - [CrossPlatformColor](./CrossPlatformColor):
     NSColor on macOS
   - [CrossPlatformColor](./CrossPlatformColor):
