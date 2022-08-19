@@ -5,10 +5,7 @@
     All values are normalised 0-\>1, so scale them how you would like in your callback
   - [ADSRView](./ADSRView):
     A click and draggable view of an ADSR Envelope (Atttack, Decay, Sustain, Release)
-  - [KeyboardView](./KeyboardView):
-    Clickable keyboard mainly used for AudioKit playgrounds
-  - [KeyboardView](./KeyboardView):
-    View that displays a piano keyboard
+  - [MIDITrackViewModel](./MIDITrackViewModel)
   - [MultitouchGestureRecognizer](./MultitouchGestureRecognizer):
     `UIGestureRecognizer` subclass which tracks the state of individual touches.
   - [FloatPlot](./FloatPlot)
@@ -29,32 +26,38 @@
     The current gesture recognizer state, as it pertains to the `sustain` setting.
   - [MetalFragment](./MetalFragment)
   - [ArcKnob](./ArcKnob)
-  - [KeyboardWidget](./KeyboardWidget)
   - [Knob](./Knob)
   - [MIDITrackView](./MIDITrackView):
     MIDI track UI similar to the one in your DAW
   - [MusicalDurationStepper](./MusicalDurationStepper)
+  - [ParameterEditor](./ParameterEditor)
   - [ReverbPresetStepper](./ReverbPresetStepper)
   - [TapCountingDrumPadGrid](./TapCountingDrumPadGrid)
   - [TempoDraggableStepper](./TempoDraggableStepper)
   - [MultitouchOverlayView](./MultitouchOverlayView)
+  - [AmplitudeView](./AmplitudeView)
+  - [AudioFileWaveform](./AudioFileWaveform)
+  - [AudioWaveform](./AudioWaveform)
   - [FFTView](./FFTView)
   - [FloatPlotView](./FloatPlotView)
   - [NodeFFTView](./NodeFFTView)
   - [NodeOutputView](./NodeOutputView)
   - [NodeRollingView](./NodeRollingView)
   - [RawOutputView](./RawOutputView)
+  - [SpectrogramView](./SpectrogramView)
+  - [SpectrumView](./SpectrumView)
+  - [TrackView](./TrackView)
+  - [MockSegment](./MockSegment)
   - [WavetableArrayView](./WavetableArrayView)
   - [WavetableView](./WavetableView)
 
 # Protocols
 
-  - [KeyboardDelegate](./KeyboardDelegate):
-    Delegate for keyboard events
   - [MultitouchGestureRecognizerDelegate](./MultitouchGestureRecognizerDelegate):
     Extension of `UIGestureRecognizerDelegate` which allows the delegate to receive messages relating to
     individual touches. The `delegate` property can be set to a class
     implementing `MultitouchGestureRecognizerDelegate` and it will receive these messages.
+  - [ViewableSegment](./ViewableSegment)
 
 # Global Typealiases
 

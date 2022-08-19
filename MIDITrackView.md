@@ -12,33 +12,17 @@ public struct MIDITrackView: View
 
 ## Initializers
 
-### `init(trackWidth:trackHeight:fileURL:noteZoom:)`
+### `init(fileURL:trackNumber:trackWidth:trackHeight:)`
 
 ``` swift
-public init(trackWidth: CGFloat, trackHeight: CGFloat, fileURL: URL, noteZoom: CGFloat = 50_000) 
+public init(fileURL: Binding<URL?>,
+                trackNumber: Int,
+                trackWidth: CGFloat,
+                trackHeight: CGFloat
+    ) 
 ```
 
 ## Properties
-
-### `isPlaying`
-
-``` swift
-@State public var isPlaying = false
-```
-
-### `fileURL`
-
-``` swift
-public var fileURL: URL
-```
-
-### `noteZoom`
-
-Sets the zoom level of the track
-
-``` swift
-public var noteZoom: CGFloat = 50_000
-```
 
 ### `body`
 

@@ -32,7 +32,7 @@ public convenience init(table: [Float],
   - size: Layer size
   - fillColor: Fill Color
   - strokeColor: Stroke color
-  - backgroundColor: Backround color
+  - backgroundColor: Background color
   - opacity: Opacity
   - isMirrored: Whether or not to display mirrored
 

@@ -2,16 +2,19 @@
 <summary>Types</summary>
 
   - [ADSRView](./ADSRView)
+  - [AmplitudeView](./AmplitudeView)
   - [ArcKnob](./ArcKnob)
+  - [AudioFileWaveform](./AudioFileWaveform)
+  - [AudioWaveform](./AudioWaveform)
   - [FFTView](./FFTView)
   - [FloatPlot](./FloatPlot)
   - [FloatPlotView](./FloatPlotView)
   - [FragmentBuilder](./FragmentBuilder)
-  - [KeyboardView](./KeyboardView)
-  - [KeyboardWidget](./KeyboardWidget)
   - [Knob](./Knob)
   - [MIDITrackView](./MIDITrackView)
+  - [MIDITrackViewModel](./MIDITrackViewModel)
   - [MetalFragment](./MetalFragment)
+  - [MockSegment](./MockSegment)
   - [MultitouchGestureRecognizer](./MultitouchGestureRecognizer)
   - [MultitouchGestureRecognizer.Mode](./MultitouchGestureRecognizer.Mode)
   - [MultitouchGestureRecognizer.MultitouchState](./MultitouchGestureRecognizer.MultitouchState)
@@ -20,12 +23,16 @@
   - [NodeFFTView](./NodeFFTView)
   - [NodeOutputView](./NodeOutputView)
   - [NodeRollingView](./NodeRollingView)
+  - [ParameterEditor](./ParameterEditor)
   - [RawOutputView](./RawOutputView)
   - [ReverbPresetStepper](./ReverbPresetStepper)
   - [RollingViewData](./RollingViewData)
+  - [SpectrogramView](./SpectrogramView)
+  - [SpectrumView](./SpectrumView)
   - [TableView](./TableView)
   - [TapCountingDrumPadGrid](./TapCountingDrumPadGrid)
   - [TempoDraggableStepper](./TempoDraggableStepper)
+  - [TrackView](./TrackView)
   - [Waveform](./Waveform)
   - [WaveformLayer](./WaveformLayer)
   - [WavetableArrayView](./WavetableArrayView)
@@ -37,8 +44,8 @@
 <details>
 <summary>Protocols</summary>
 
-  - [KeyboardDelegate](./KeyboardDelegate)
   - [MultitouchGestureRecognizerDelegate](./MultitouchGestureRecognizerDelegate)
+  - [ViewableSegment](./ViewableSegment)
 
 </details>
 

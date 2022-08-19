@@ -156,7 +156,7 @@ public override func draw(_ rect: CGRect)
 <dt><code>!((!os(macOS) || targetEnvironment(macCatalyst)))</code></dt>
 <dd>
 
-Draw table view in  a rectange
+Draw table view in a rectangle
 
 ``` swift
 override public func draw(_ rect: CGRect) 
